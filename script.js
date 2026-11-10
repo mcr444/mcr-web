@@ -235,3 +235,5 @@ document.querySelectorAll('.service-slideshow').forEach(async slideshow => {
         }, 650);
     }, 3000);
 });
+
+document.getElementById("year").textContent = new Date().getFullYear();
